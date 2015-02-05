@@ -6,13 +6,13 @@
                                                   
 ---
 #Links Úteis
-Aqui serão colocados links úteis para APDA assim como tópicos que são de vital importancia.
+Aqui serão colocados links úteis para APDA assim como tópicos que são de vital importância.
 
 Eu vou começar com um editor de MarkDown, por que o github tem um editor muito ruim. http://dillinger.io/
 
 #### Textos e discussões relevantes e/ou comuns
 
-- [O que é Programação Orientada à
+- [O que é Programação Orientada a
   Objetos?](https://gist.github.com/robotlolita/11252065) - Texto do
   [Quildreen Motta](https://github.com/robotlolita)
 - [Functional Programming should 
