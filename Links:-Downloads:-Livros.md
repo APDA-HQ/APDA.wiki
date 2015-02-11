@@ -13,3 +13,4 @@
 - [Free Programming Books](https://github.com/vhf/free-programming-books/blob/master/free-programming-books.md)
 - [Learn X in Y Minutes](http://learnxinyminutes.com/)
 - [Programming, Motherfucker](http://programming-motherfucker.com/)
+- [Haskell: Primeiros passos e bookmarks](https://gist.github.com/pedropazello/ad01313e7e2a3eab9f46#haskell-primeiros-passos-e-bookmarks)
