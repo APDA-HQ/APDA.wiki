@@ -20,3 +20,4 @@ Eu vou começar com um editor de MarkDown, por que o github tem um editor muito 
 - [Programação Funcional 
   Deve Ser Sua Prioridade número #1 em 2015](https://github.com/ericdouglas/traduz-ai/blob/master/javascript/009-programacao-funcional-prioridade-2015.md)
  (Versão em português traduzida pelo pessoal do [traduz ai](https://github.com/ericdouglas/traduz-ai))
+- [Empreendedorismo para iniciantes](https://github.com/Caothic/documentos_e_links_uteis/blob/master/Empreendedorismo%20para%20iniciantes)
